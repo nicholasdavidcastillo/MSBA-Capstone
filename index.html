@@ -141,7 +141,7 @@ html.mobile .lim li{margin-bottom:14px}
 html.mobile .lim ol{font-size:13pt}
 .imp{background:#eef6f1;border-left-color:#3a7d5c}
 .imp h2{background:#3a7d5c}
-.imp ol{justify-content:flex-start;gap:22px;padding-top:6px}
+.imp ol{justify-content:space-evenly;gap:0;padding-top:0;font-size:10.4pt;line-height:1.28}
 html.mobile .imp ol{display:block}
 </style></head><body>
 <div class="stage"><div class="scaler"><div class="page">
@@ -169,7 +169,12 @@ html.mobile .imp ol{display:block}
 <h2>Improvements</h2>
 <ol>
 <li><b>SAM.gov API integration.</b> Use the SAM.gov API to fill in company contracts, award status and contact information, with final approval by SBDC/EDC.</li>
-<li><b>AI Assistant: persistent conversational entity tracking.</b> Keep company identifiers throughout an AI conversation instead of relying on keyword-based recognition of follow-up questions. Our current approach is lightweight and covers many common interactions, but not every way a question can be phrased.</li>
+<li><b>AI Assistant: persistent entity tracking.</b> Keep company identifiers through a whole conversation instead of relying on keywords to recognize follow-up questions.</li>
+<li><b>Live data connection.</b> Connect every dashboard chart directly to the live database, with a documented refresh schedule.</li>
+<li><b>Restore financial reporting.</b> Turn burn rate and spend-down (Q5a, Q5b) back on once spending data is provided.</li>
+<li><b>Trend lines.</b> Add month-over-month trends, including readiness shift, once a second scored snapshot exists.</li>
+<li><b>Data cleanup.</b> Fix blank certification flags, negative obligations and repeated company names.</li>
+<li><b>Rebalance the fit score.</b> The &ldquo;High&rdquo; label mostly flags existing DoD awardees; reweighting it would surface new innovators.</li>
 </ol>
 </div>
 </div>
